@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Collection</title>
+   <!--Tailwind css CDN link-->
+  <link href="
+https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
+" rel="stylesheet">
+</head>
+
+<body>
+  <!--navbar-->
+  <nav class=" bg-white p-5 flex items-center justify-between sticky top-0 z-10">
+    <h1 class="text-2xl font-bold">NOSTRA</h1>
+
+
+    <svg id="menuicon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+      class="w-5 h-6 md:hidden">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+    </svg>
+    <ul class="flex gap-5 text-black-600 p-2 hidden md:flex">
+      <li>
+        <a class=" hover:underline  hover:text-red-700" href="./index.html">Home</a>
+      </li>
+      <li>
+        <a class="hover:underline hover:text-red-700" href="#">New Arrival</a>
+      </li>
+      <li>
+        <a class="hover:underline  hover:text-red-700" href="#">Most Wanted</a>
+      </li>
+      <li>
+        <a class="hover:underline  hover:text-red-700" href="./collections.html">Collections</a>
+      </li>
+      <li>
+        <a class="hover:underline hover:text-red-700" href="./contact.html">Contact Us</a>
+      </li>
+
+    </ul>
+
+  </nav>
+
+  <body class="bg-white text-black font-sans p-6">
+
+    <div class="flex gap-10">
+      <!-- Sidebar -->
+      <div class="w-1/4 space-y-6">
+        <!-- Occasion -->
+        <div>
+          <h2 class="text-xl font-semibold mb-2">Occasion</h2>
+          <label class="block"><input type="checkbox" class="mr-2">Summer</label>
+          <label class="block"><input type="checkbox" class="mr-2">Party</label>
+          <label class="block"><input type="checkbox" class="mr-2">Beach</label>
+        </div>
+
+        <!-- Colors -->
+        <div>
+          <h2 class="text-xl font-semibold mb-2">Colors</h2>
+          <label class="block"><input type="checkbox" class="mr-2">Red</label>
+          <label class="block"><input type="checkbox" class="mr-2">Blue</label>
+          <label class="block"><input type="checkbox" class="mr-2">White</label>
+          <label class="block"><input type="checkbox" class="mr-2">Green</label>
+        </div>
+
+        <!-- Arrivals -->
+        <div>
+          <h2 class="text-xl font-semibold mb-2">Arrivals</h2>
+          <label class="block"><input type="checkbox" class="mr-2">New</label>
+          <label class="block"><input type="checkbox" class="mr-2">Old</label>
+        </div>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="w-3/4">
+        <!--search bar-->
+        <section class="text-center  mt-0 ">
+          <div class="w-full max-w-xl mx-auto p-4 ">
+            <div class="relative">
+              <input id="search" type="text" placeholder="Search" class=" w-full  rounded-full border border-black py-2 px-4 pr-10 text-black
+                        -700 placeholder-black-500 focus:outline-none focus:ring focus:ring-blue-500" />
+              <div class="absolute inset-y-0 right-3 flex items-center pointer-events-none">
+                <svg class="w-5 h-5 text-black
+                        -500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </section>
+      
+  <!--side navbar-->
+    <section id="sidenav" class="bg-green-100 fixed z-20 top-0 transition-all duration-1000 " style="width: 50%;height: 100vh;right: -50%;">
+   <div class="text-right p-5">
+    <p id="closenav" class="inline cursor-pointer">X</p>
+
+   </div>
+    <ul class="flex  flex-col gap-10 items-center text-black-600 p-2">
+            <li>
+                <a class=" hover:underline  hover:text-red-700" href="./index.html">Home</a>
+            </li>
+            <li>
+                <a class="hover:underline hover:text-red-700" href="#">New Arrival</a>
+            </li>
+            <li>
+                <a class="hover:underline  hover:text-red-700" href="#">Most Wanted</a>
+            </li>
+            <li>
+                <a class="hover:underline  hover:text-red-700" href="./collections.html">Collections</a>
+            </li>
+            <li>
+                <a class="hover:underline hover:text-red-700" href="./contact.html">Contact Us</a>
+            </li>
+
+        </ul>
+          </section>
+        <!-- Grid -->
+        <div id="productcontainer"class="grid grid-cols-3 gap-6 mt-5">
+      
+          <div class="text-center ">
+            <img src="./images/d1.jfif" alt=" Summer Shirt" class="mx-auto w-60 h-64 mb-2">
+            <p> Summer Shirt</p>
+            <p class="font-semibold">₹220</p>
+          </div>
+
+          <div class="text-center">
+            <img src="./images/d2.jfif" alt="Summer Green" class="mx-auto mb-2">
+            <p>Summer Green</p>
+            <p class="font-semibold">₹260</p>
+          </div>
+
+          <div class="text-center">
+            <img src="./images/d22.jfif" alt="Party Floral Shirt" class="mx-auto mb-2">
+            <p>Party Floral Shirt</p>
+            <p class="font-semibold">₹399</p>
+          </div>
+
+          <div class="text-center">
+            <img src="./images/d3.jfif" alt="Floral Shirt" class="mx-auto mb-2">
+            <p>Floral Shirt</p>
+            <p class="font-semibold">₹399</p>
+          </div>
+
+          <div class="text-center">
+            <img src="./images/d4.jfif" alt="Beach Shirt" class="mx-auto mb-2">
+            <p>Beach Shirt</p>
+            <p class="font-semibold">₹359</p>
+          </div>
+
+          <div class="text-center">
+            <img src="./images/d5.jfif" alt="Shirt Party " class="mx-auto mb-2">
+            <p>Shirt Party </p>
+            <p class="font-semibold">₹359</p>
+          </div>
+
+          <div class="text-center">
+            <img src="./images/d6.jfif" alt="Formal Shirt" class="mx-auto mb-2">
+            <p>Formal Shirt</p>
+            <p class="font-semibold">₹399</p>
+          </div>
+
+          <div class="text-center">
+            <img src="./images/d7.jfif" alt=" Trendy Shirt" class="mx-auto mb-2">
+            <p>Trendy Shirt</p>
+            <p class="font-semibold">₹359</p>
+          </div>
+
+          <div class="text-center">
+            <img src="./images/d8.jfif" alt="Classy Shirt" class="mx-auto mb-2">
+            <p>Classy Shirt</p>
+            <p class="font-semibold">₹220</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+        <!--newsletter-->
+        <section class="text-center">
+            <h1 class="text-3xl font-bold mt-5 text-center">Join Our newsLetter</h1>
+            <p>Signup for our email newspaper to get exclusive discounts, updates, and more
+
+            </p>
+            <input type="text" class="border border-black p-2 m-3" style="width:70%;">
+            <br>
+            <button class=" bg-black text-white p-3 m-1 underline">
+                Subscribe
+            </button>
+        </section>
+        <!--footer-->
+        <section class="bg-yellow-600 p-10">
+            <h1 class="text-3xl font-bold mb-3">Nostra</h1>
+            <p>Nostra is your trusted fashion and lifestyle destination. We bring together top brands, exclusive
+                collections, and everyday essentials — all in one place. Shop with confidence and enjoy a seamless
+                online
+                experience.</p>
+            <i class="fa-brands fa-instagram" style="color: #131010;"></i>
+            <i class="fa-brands fa-twitter" style="color: #141415;"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <p>@2021 Nostra.com</p>
+        </section>
+<script src="./collections.js"></script>
+</body>
+
+</html>
+ 

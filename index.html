@@ -18,12 +18,42 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
     <nav class=" bg-white p-5 flex items-center justify-between sticky top-0 z-10">
         <h1 class="text-2xl font-bold ">NOSTRA</h1>
 
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+        <svg id="menuicon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
             class="w-5 h-6 md:hidden">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
         </svg>
 
         <ul class="flex gap-5 text-black-600 p-2 hidden md:flex">
+            <li>
+                <a class=" hover:underline  hover:text-red-700" href="./index.html">Home</a>
+            </li>
+            <li>
+                <a class="hover:underline hover:text-red-700" href="#NewArrival">New Arrival</a>
+            </li>
+            <li>
+                <a class="hover:underline  hover:text-red-700" href="#MostWanted">Most Wanted</a>
+            </li>
+            <li>
+                <a class="hover:underline  hover:text-red-700" href="./collections.html">Collections</a>
+            </li>
+            <li>
+                <a class="hover:underline hover:text-red-700" href="./contact.html">Contact Us</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+
+    <!--side navbar-->
+    <section id="sidenav" class="bg-green-100 fixed z-20 top-0 transition-all duration-1000 " style="width: 50%;height: 100vh;right: -50%;">
+   <div class="text-right p-5">
+    <p id="closenav" class="inline cursor-pointer">X</p>
+
+   </div>
+  
+    <ul class="flex  flex-col gap-10 items-center text-black-600 p-2">
             <li>
                 <a class=" hover:underline  hover:text-red-700" href="./index.html">Home</a>
             </li>
@@ -34,15 +64,15 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
                 <a class="hover:underline  hover:text-red-700" href="#">Most Wanted</a>
             </li>
             <li>
-                <a class="hover:underline  hover:text-red-700" href="./collection.html">Collections</a>
+                <a class="hover:underline  hover:text-red-700" href="./collections.html">Collections</a>
             </li>
             <li>
                 <a class="hover:underline hover:text-red-700" href="./contact.html">Contact Us</a>
             </li>
 
         </ul>
+          </section>
 
-    </nav>
 
     <!--header -->
     <section class="flex justify-center p-5 ">
@@ -67,37 +97,37 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
         <h2 class="font-bold text-3xl mt-5 ">Brands</h2>
         <div class="grid grid-cols-2 md:grid-cols-4 mt-5 gap-5">
             <div>
-                <img src="./images/s1" alt="image" class="w-60">
-                <p class="text-center text-2xl">Puma</p>
+                <img src="./images/s1" alt="image" class="w-64">
+                <p class="text-center text-2xl mr-10 mt-1">Puma</p>
             </div>
             <div>
-                <img src="./images/s2.webp" alt="image" class="w-40">
-                <p class="text-center text-2xl">Nike</p>
+                <img src="./images/s2.webp" alt="image" class="w-48">
+                <p class="text-center text-2xl mt-1 mr-10">Nike</p>
             </div>
             <div>
-                <img src="./images/Gucci-Logo-1-scaled-1155x770.jpg" alt="image" class="w-60">
+                <img src="./images/Gucci-Logo-1-scaled-1155x770.jpg" alt="image" class="w-80">
                 <p class="text-center text-2xl">Gucci</p>
             </div>
             <div>
-                <img src="./images/louis-vuitton-cover.png" alt="image" class="w-60">
-                <p class="text-center text-2xl">Louis-Vuitton</p>
+                <img src="./images/louis-vuitton-cover.png" alt="image" class="w-80">
+                <p class="text-center text-2xl mt-6">Louis-Vuitton</p>
             </div>
             <div>
                 <img src="./images/Lululemon-Emblem.png" alt="image" class="w-60">
-                <p class="text-center text-2xl mt-4">Lululemon</p>
+                <p class="text-center text-2xl mt-24">Lululemon</p>
             </div>
             <div>
                 <img src="./images/otto-men-vest-comfo-white-size-110-cm-pack-of-10-product-images-rvl5srtrbr-1-202310011422.webp"
-                    alt="images" class="w-40">
-                <p class="text-center text-2xl">Otto</p>
+                    alt="images" class="w-56">
+                <p class="text-center text-2xl mt-1 mr-20">Otto</p>
             </div>
             <div>
-                <img src="./images/Adidas-Logo.png" alt="images" class="w-60">
-                <p class="text-center text-2xl mt-4">Adidas</p>
+                <img src="./images/Adidas-Logo.png" alt="images" class="w-80 ">
+                <p class="text-center text-2xl mt-16">Adidas</p>
             </div>
             <div>
-                <img src="./images/images.png" alt="images" class="w-40">
-                <p class="text-center text-2xl mt-3">Van Hausen</p>
+                <img src="./images/images.png" alt="images" class="w-52 ml-14 ">
+                <p class="text-center text-2xl mt-8">Van Hausen</p>
             </div>
 
         </div>
@@ -112,7 +142,7 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
         </p>
     </div>
     <div class="md:flex  ">
-        <div class="border border-black border rounded-2xl p-2 m-6 bg-gray-200">
+        <div class=" border-black border rounded-2xl p-2 m-6 bg-gray-200">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
                 stroke="currentColor" class="w-6 h-6 inline">
                 <path stroke-linecap="round" stroke-linejoin="round"
@@ -164,7 +194,9 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
 
 
     <!--New arrivals-->
-    <section class="p-4">
+    <section id="NewArrival" class="p-4">
+        
+        
         <h1 class="font-bold mt-3 text-3xl mb-5">New Arrivals</h1>
         <div class="grid grid-cols-2  md:grid-cols-4 gap-5">
             <div class="relative rounded-xl overflow-hidden shadow-lg max-w-sm">
@@ -188,54 +220,47 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
 
     </section>
     <!--Most wanted-->
-    <section class="p-4">
+    <section id="MostWanted"class="p-4  ">
         <h2 class="font-bold mt-3 text-3xl mb-5">Most Wanted</h2>
-        <div class="grid grid-cols-2  md:grid-cols-4 gap-5">
-        <div class="relative ">
-            <img src="./images/1.jfif" alt="most -1" class="h-[250px] w-[200px] relative">
-            <h1 class="absolute top-0 left-[10px] p-3 m-2 border rounded-xl bg-red-500 text-white">Sale</h1>
-        </div>
-        <div class="relative">
-            <img src="./images/2.jfif" alt="most -1" class="h-[250px] w-[200px] relative">
-            <h1 class="absolute top-0 left-[10px] p-3 m-2 border rounded-xl bg-red-500 text-white">Sale</h1>
-        </div>
-        <div class="relative">
-            <img src="./images/d1.jfif" alt="most -1" class="h-[250px] w-[200px] relative">
-            <h1 class="absolute top-0 left-[10px] p-3 m-2 border rounded-xl bg-red-500 text-white">Sale</h1>
-        </div>
-        <div class="relative">
-            <img src="./images/f2.jpeg" alt="most -1" class="h-[250px] w-[200px] relative">
-            <h1 class="absolute top-0 left-[10px] p-3 m-2 border rounded-xl bg-red-500 text-white">Sale</h1>
-        </div>
-        <div class="relative">
-            <img src="./images/f5.jfif" alt="most -1" class="h-[250px] w-[200px] relative">
-            <h1 class="absolute top-0 left-[10px] p-3 m-2 border rounded-xl bg-red-500 text-white">Sale</h1>
-        </div>
-        <div class="relative">
-            <img src="./images/f4.jfif" alt="most -1" class="h-[250px] w-[200px] relative">
-            <h1 class="absolute top-0 left-[10px] p-3 m-2 border rounded-xl bg-red-500 text-white">Sale</h1>
-        </div>
-        
-        <div class="relative">
-            <img src="./images/f6.jfif" alt="most -1" class="h-[250px] w-[200px] relative">
-            <h1 class="absolute top-0 left-[10px] p-3 m-2 border rounded-xl bg-red-500 text-white">Sale</h1>
-        </div>
-        <div class="relative">
-            <img src="./images/f7.jfif" alt="most -1" class="h-[250px] w-[200px] relative" > 
-            <h1 class="absolute top-0 left-[10px] p-3 m-2 border rounded-xl bg-red-500 text-white">Sale</h1>
-        </div>
-        <div class="relative">
-            <img src="./images/f8.jfif" alt="most -1" class="h-[250px] w-[200px] relative" > 
-            <h1 class="absolute top-0 left-[10px] p-3 m-2 border rounded-xl bg-red-500 text-white">Sale</h1>
-        </div>
-        </div>
-    </section>
-
+       <body class="bg-gray-100 p-8">
+  <div class="overflow-x-auto whitespace-nowrap scroll-smooth">
+    <div class="inline-block px-2">
+      <img src="./images/1.jfif" class="rounded-lg inline-block w-30 h-30 object-cover" />
+    </div>
+    <div class="inline-block px-2">
+      <img src="./images/2.jfif" class="rounded-lg inline-block w-30 h-30 object-cover" />
+    </div>
+    <div class="inline-block p-2">
+      <img src="./images/d7.jfif" class="rounded-lg inline-block w-30 h-30 object-cover" />
+    </div>
+    <div class="inline-block px-2">
+      <img src="./images/f2.jpeg" class="rounded-lg inline-block w-30 h-30 object-cover" />
+    </div>
+   
+    <div class="inline-block px-2">
+      <img src="./images/f4.jfif" class="rounded-lg inline-block w-30 h-30 object-cover" />
+    </div>
+    <div class="inline-block px-2">
+      <img src="./images/f5.jfif" class="rounded-lg inline-block w-30 h-30 object-cover" />
+    </div>
+     <div class="inline-block px-2">
+      <img src="./images/f6.jfif" class="rounded-lg inline-block w-30 h-30 object-cover" />
+    </div>
+     <div class="inline-block px-2">
+      <img src="./images/f7.jfif" class="rounded-lg inline-block w-30 h- 30 object-cover" />
+    </div>
+     <div class="inline-block px-2">
+      <img src="./images/f8.jfif" class="rounded-lg inline-block w-30 h-30 object-cover" />
+    </div>
+     <div class="inline-block px-2">
+      <img src="./images/d1.jfif" class="rounded-lg inline-block w-30 h-30 object-cover" />
+    </div>
+</section>
 
     <!-- Image Section -->
     <section class=" flex justify-center p-5 bg-yellow-200">
         <div class="md:w-2/3 w-full">
-            <img src="./images/offer.jpg" alt="Men Clothing" class=" border border rounded-2xl h-full object-cover">
+            <img src="./images/offer.jpg" alt="Men Clothing" class="  border rounded-2xl h-full object-cover">
         </div>
 
         <!-- Text Content -->
@@ -275,6 +300,11 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
         <i class="fa-brands fa-facebook"></i>
         <p>@2021 Nostra.com</p>
     </section>
+<script src="./index.js">
+
+    </script>
+
+
 
 </body>
 
